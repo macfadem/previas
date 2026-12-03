@@ -1,0 +1,7 @@
+# Prévias
+
+Prévias de sites para clientes, publicadas pelo GitHub Pages em https://macfadem.github.io/previas/.
+Nenhuma é o site oficial do cliente, e todas ficam fora do Google (noindex).
+
+- `crialle3d/`: prévia do site da Crialle 3D
+- `crialle3d/atendimento/`: simulação do atendimento automático no WhatsApp
